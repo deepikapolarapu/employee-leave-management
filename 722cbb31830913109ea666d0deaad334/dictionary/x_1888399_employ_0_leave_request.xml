@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="70724c0e830913109ea666d0deaad376" label="Leave Request" max_length="40" name="x_1888399_employ_0_leave_request" type="collection">
+        <element label="Days Count" max_length="40" name="days_count" type="integer"/>
+        <element label="Reason" max_length="40" name="reason" type="string"/>
+        <element label="Start Date" max_length="255" name="start_date" type="glide_date"/>
+        <element label="End Date" max_length="40" name="end_date" type="glide_date"/>
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element label="Leave Type" max_length="40" name="leave_type" type="string"/>
+        <element label="Manager Comments" max_length="40" name="manager_comments" type="string"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+    </element>
+</database>

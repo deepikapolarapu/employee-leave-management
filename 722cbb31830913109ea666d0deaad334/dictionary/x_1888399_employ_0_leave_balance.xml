@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f3ad7bf1830913109ea666d0deaad30b" label="Leave Balance" max_length="40" name="x_1888399_employ_0_leave_balance" type="collection">
+        <element default="1" label="Total leaves" max_length="255" name="total_leaves" type="integer"/>
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element default="20" label="Remaining Leaves" max_length="255" name="remaining_leaves" type="integer"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+    </element>
+</database>
